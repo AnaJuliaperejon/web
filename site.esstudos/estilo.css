@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+}
+
+/* Estilização da navegação lateral */
+.sidebar {
+  width: 200px;
+  background-color: rgba(229, 198, 193, 1);
+  color: white;
+  padding: 10px;
+  position: fixed;
+  height: 100vh;
+  display: flex;
+  flex-direction:  column;
+  justify-content:space-evenly ;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin-bottom: 5px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+#cor1{
+    background-color: rgba(234, 177, 63, 1);
+}
+#cor2{
+    background-color: rgba(208, 40, 39, 1);
+}
+#cor3{
+    background-color: rgba(39, 159, 186, 1);
+}
+#cor4{
+    background-color: rgba(66, 81, 26, 1);
+}
+
+.sidebar a:hover {
+  background-color: #555;
+  transform: scale(1.05);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Área do conteúdo */
+.content {
+  margin-left: 220px; /* Espaço para a navegação */
+  width: calc(100% - 220px);
+  text-align: justify;
+}
+
+/* Banner */
+/* .banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+} */
+
+/* Divisão central */
+.main-content {
+  display: flex;
+  padding: 20px;
+}
+
+.news {
+  width: 50%;
+  padding: 10px;
+}
+
+.news h2 {
+  margin-bottom: 10px;
+}
+
+.post-it-container {
+  width: 50%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.post-it {
+  width: 90%;
+  height: 150px;
+  padding: 15px;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  font-size: 18px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: text;
+  font-weight: bold;
+}
